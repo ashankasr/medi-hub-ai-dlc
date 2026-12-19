@@ -22,5 +22,5 @@ equivalent.
 | National Medication List (*Nationella läkemedelslistan*) | National register of a patient's prescribed and dispensed medicines, shared across care providers. | G22 |
 | Tilltalsnamn | The given name a person goes by, marked in the population register among their given names. Shown on the waiting list. | G24 |
 | Orphaned registration | A patient created at a hospital but never checked in. Kept in S1; cleanup rule open (Q-015). | G26 |
-| Queue number | Number given to every patient at check-in. Screens the public can see show only this number, never name or personnummer. | G27, G28 |
+| Queue number | Number given to every patient at check-in: a letter per clinic plus a number that restarts each day (A-001). Screens the public can see show only this number, never name or personnummer. | G27, G28, G36 |
 | Safety-relevant | Label for work where a defect could harm a patient. Its PRs need the user's explicit approval with test evidence before merge. A development rule, not an app feature. | G35 |

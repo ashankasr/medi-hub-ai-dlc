@@ -177,6 +177,19 @@ replied: "I approve all of your recommendations".
   list test evidence showing that a protected patient's details never appear, using the protected test
   identities. This is a **development-process rule**, not an app feature.
 
+**Review of C5 (2026-10-12)**
+
+Claude asked four questions, each with a recommendation. The user: "I agree with your recommendations".
+
+- **G36.** A **queue number** is a **letter per clinic plus a number that restarts each day**, e.g. A-001
+  and B-001, so numbers never clash on a shared screen later.
+- **G37.** Patients still on the list at the end of the day are **closed automatically at midnight**
+  with the reason ***not removed***. The next day's list starts empty.
+- **G38.** There is **no undo** for a removal in S1. A patient removed by mistake is checked in again
+  and gets a new queue number.
+- **G39.** The waiting list **updates by itself** within a few seconds, so receptionists at the same
+  clinic see each other's check-ins and removals without refreshing.
+
 ## Assumptions accepted
 
 None new. A2 (PDL interpretation) still stands and underlies G11 and G13.
@@ -288,6 +301,7 @@ Features C1–C7 as in D12. Created now: C1, C2, C4 and C5, scoped to S1.
   the identified patient to a clinic, so that the clinic knows they have arrived.
   - The receptionist picks a clinic from the hospital's seeded outpatient clinics, and the choice is
     remembered per user (G14).
+  - The queue number is the clinic's letter plus a number that restarts each day, e.g. A-001 (G36).
   - The check-in records the patient, the clinic, the arrival time and a **queue number** (G28). The
     receptionist tells the patient their number.
   - A patient already waiting at that clinic cannot be checked in there again (G14).
@@ -303,7 +317,11 @@ Features C1–C7 as in D12. Created now: C1, C2, C4 and C5, scoped to S1.
     story.
   - Removing a patient requires a reason, *called in* or *left without being seen*, stored on the
     check-in (G16).
-  - A removed patient disappears from the list.
+  - A removed patient disappears from the list. There is no undo; a patient removed by mistake is
+    checked in again with a new queue number (G38).
+  - Patients still on the list at midnight are closed automatically with the reason *not removed*
+    (G37).
+  - The list updates by itself within a few seconds, without a manual refresh (G39).
   - Requires `reception.checkin` (G17).
 
 **Seed data for S1 (G2):** one hospital tenant with at least two outpatient clinics; a receptionist user
