@@ -63,7 +63,7 @@ Patient data is governed by GDPR and the Swedish Patient Data Act (PDL). The pla
 
 _Status: emerging_
 
-In scope over time: patient administration, outpatient scheduling, EMR, clinical documentation, orders and results, medication and pharmacy, emergency department, theatre, billing, claims, patient portal, management reporting.
+In scope over time: patient administration, outpatient scheduling and referral management, EMR, clinical documentation, orders and results, medication and pharmacy, emergency department, theatre, billing, claims, patient portal, management reporting.
 
 Laboratory and radiology are planned for a later phase.
 
