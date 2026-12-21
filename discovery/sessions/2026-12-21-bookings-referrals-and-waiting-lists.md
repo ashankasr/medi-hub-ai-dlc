@@ -116,5 +116,5 @@ Related: insurer referrals (B1) touch funding and payers, which stay deferred (Q
 
 | Section | Change | Status transition | Applied? |
 | --- | --- | --- | --- |
-| §4 Platform Scope | Name referral management with patient administration and outpatient scheduling (B8, B9) | emerging -> emerging | proposed |
+| §4 Platform Scope | Name referral management with patient administration and outpatient scheduling (B8, B9) | emerging -> emerging | yes, commit 1e6f855 (#39) |
 | §5 First Slice | None. S1 is the drop-in list of B4 (A4); booked check-in remains slice S5. | — | — |
