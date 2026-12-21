@@ -24,3 +24,11 @@ equivalent.
 | Orphaned registration | A patient created at a hospital but never checked in. Kept in S1; cleanup rule open (Q-015). | G26 |
 | Queue number | Number given to every patient at check-in: a letter per clinic plus a number that restarts each day (A-001). Screens the public can see show only this number, never name or personnummer. | G27, G28, G36 |
 | Safety-relevant | Label for work where a defect could harm a patient. Its PRs need the user's explicit approval with test evidence before merge. A development rule, not an app feature. | G35 |
+| Referral (*remiss*) | A request for a patient to be seen at a clinic, from a GP, another hospital, an insurer or the patient. A way in, not a kind of visit: a doctor assesses it and it becomes a booked appointment. | B2, B8 |
+| Self-referral (*egenremiss*) | A referral the patient writes themselves, for clinics that accept it. | B1 |
+| New visit (*nybesök*) | A patient's first visit for a referral or new problem. | B2 |
+| Follow-up (*återbesök*) | A later visit for the same problem, normally with the same clinician. | B2, B3 |
+| Appointment letter (*kallelse*) | The notice telling a patient when and where their appointment is. | B8 |
+| Booked patient | A patient with an appointment for a clinician at a set time. Waits for that clinician and time. | B4 |
+| Drop-in | Walk-in at a clinic without a booking; seen by whoever is free, in arrival order. S1's waiting list is the drop-in list. | B4, A4 |
+| Waiting-list mode | Clinic setting: one combined list, or two lists (booked by clinician and time, plus drop-in by arrival). | B4, B5 |
